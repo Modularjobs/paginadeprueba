@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto actualizado con Bootstrap por CDN</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap por CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS mínimo solo si se necesita tono exacto -->
+    <link rel="stylesheet" href="assets/css/estilos.css">
+</head>
+
+<body class="bg-light">
+
+    <!-- Navbar superior -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Mi Proyecto</a>
+            <div>
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Container principal -->
+    <div class="container mt-5">
+
+        <!-- Sección HERO -->
+        <section class="p-5 mb-4 bg-primary text-white rounded text-center">
+            <h1 class="text-danger">Bienvenido a Mi Sitio Web</h1>
+            <p class="lead">
+                Este es un sitio de ejemplo utilizando Bootstrap para mejorar su diseño,
+                organización y visualización responsiva.
+            </p>
+        </section>
+
+        <!-- Título rojo con clase Bootstrap -->
+        <h2 class="text-danger text-center">Imagen Principal</h2>
+
+        <!-- Imagen centrada 400x300 -->
+        <div class="text-center my-4">
+            <img src="assets/img/imagen.jpeg" 
+                 class="img-fluid rounded d-block mx-auto"
+                 width="400" height="300"
+                 alt="Imagen principal">
+
+            <!-- Nota de proporción -->
+            <p class="text-muted mt-2">
+                Nota: La imagen fue recortada proporcionalmente usando Bootstrap (img-fluid).
+            </p>
+        </div>
+
+        <!-- Botón de acción -->
+        <div class="text-center mb-4">
+            <button class="btn btn-success btn-lg">
+                Ver Más Información
+            </button>
+        </div>
+
+        <!-- Alerta informativa -->
+        <div class="alert alert-info text-center">
+            Sitio cargado correctamente con Bootstrap
+        </div>
+
+    </div>
+
+    <!-- JS Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+<!-- Footer con nombre -->
+ <footer>
+  <div class="alert alert-info text-center">
+    <p>© 2025 - Raúl Antonio Norambuena. Lección 4 </p>
+    </div>
+  </footer>
+
+</html>
+
+
+ 
